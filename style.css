@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(135deg, #4facfe, #6a5cff);
+
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container{
+    background: white;
+    width: 700px;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+h1{
+    text-align: center;
+    font-size: 60px;
+    color: #1f2b6c;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #6a5cff;
+}
+
+form{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#inputTarea{
+    flex: 1;
+    padding: 18px;
+    font-size: 20px;
+    border-radius: 15px;
+    border: 2px solid #ddd;
+}
+
+button{
+    width: 70px;
+    border: none;
+    border-radius: 15px;
+    background: #6a5cff;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+#lista{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tarea{
+    background: #f5f5ff;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.izquierda{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.completada{
+    text-decoration: line-through;
+    color: gray;
+}
+
+.eliminar{
+    background: crimson;
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#estadisticas{
+    margin-top: 20px;
+    background: #ece8ff;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 20px;
+}body {
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: white;
+    width: 700px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    font-size: 60px;
+    color: #ff6a00;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ee0979;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#inputTarea {
+    flex: 1;
+    padding: 18px;
+    font-size: 20px;
+    border-radius: 15px;
+    border: 2px solid #ddd;
+    text-align: center;
+}
+
+button {
+    width: 70px;
+    border: none;
+    border-radius: 15px;
+    background: #ff6a00;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ee0979;
+}
+
+#lista {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tarea {
+    background: #fdf2f8;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.izquierda {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.completada {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.eliminar {
+    background: crimson;
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#estadisticas {
+    margin-top: 20px;
+    background: #ffe4e1;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
